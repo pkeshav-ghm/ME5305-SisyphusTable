@@ -1,4 +1,4 @@
-# Kinetic Sand Table (CoreXY) — ME 5305, Team Mecha 03
+# Kinetic Sand Table (CoreXY) - ME 5305, Team Mecha 03
 
 **Live Portfolio:** [ME 5305 Project Showcase →](https://pkeshav-ghm.github.io/ME5305-SisyphusTable/)
 
