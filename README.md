@@ -97,4 +97,4 @@ An electro-mechanical kinetic art platform created for **ME 5305 (Mechatronics)*
 | `VDDA` (pin 29) and `VREF+` (pin 28) floating | Added bodge wire from `3V3` to decoupling caps `C13` and `C16` |
 | External `J2` power path bypasses fuse `F1` | **Open item:** no inline fuse on Rev 1 (slated for Rev 2) |
 
-For full design rationale, Lab 9/10 summaries, diagrams, and demo clips, see the [ME 5305 Portfolio Page](https://<YOUR_USERNAME>.github.io/<YOUR_REPO>/).
+For full design rationale, Lab 9/10 summaries, diagrams, and demo clips, see the [ME 5305 Portfolio Page](https://pkeshav-ghm.github.io/ME5305-SisyphusTable/).
