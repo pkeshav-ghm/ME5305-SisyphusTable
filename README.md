@@ -4,7 +4,7 @@
 
 An electro-mechanical kinetic art platform created for **ME 5305 (Mechatronics)** at Cal Poly (Fall 2026). Beneath a shallow sand tray, a magnet riding on a belt-driven CoreXY carriage guides a steel sphere along continuous paths. A custom **STM32G431RBT6** board (designed in Autodesk Fusion Electronics and fabricated by JLCPCB) coordinates two NEMA 17 steppers, analog knobs, and homing switches.
 
-- **Manual Mode:** Behaves like an Etch A Sketch—two rotary potentiometers command the ball's X and Y coordinates in real time.
+- **Manual Mode:** Behaves like an Etch A Sketch-two rotary potentiometers command the ball's X and Y coordinates in real time.
 - **Pattern Mode:** Executes continuous **spiral, rose, spirograph, and star** trajectories calculated on the fly using the STM32's CORDIC math engine, with a knob to vary drawing speed and a pushbutton to cycle patterns.
 
 **Group Members:** Parthiv Keshav · Aiden Theocheung · Ellie Hintzman
